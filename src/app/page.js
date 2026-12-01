@@ -1,6 +1,6 @@
-import Hero from "./components/Hero.jsx";
-import Kartu from "./components/kartu.jsx";
-import Footer from "./components/footer.jsx";
+import Hero from "../components/Hero.jsx";
+import Kartu from "../components/kartu.jsx";
+import Footer from "../components/footer.jsx";
 
 
 export default function Home() {
@@ -8,7 +8,7 @@ export default function Home() {
     <>
       <main className="mx-auto max-w-5xl px-4 py-10">
         <Hero
-          nama="Maica Aprilia Qirania Putri"
+          nama="Zahra Nailul Aisyah"
           tagline="Siswa kelas X SMK, calon Junior Web Developer di Kelas Industri UBIG."
         />
 
